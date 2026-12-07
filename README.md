@@ -126,6 +126,7 @@ print("Predicted Output:", prediction.item())
 
 ```
 
+
 ### Dataset Information
 <img width="518" height="397" alt="Screenshot 2026-07-30 084702" src="https://github.com/user-attachments/assets/76ddb4f9-b84c-43fc-8b1f-87d5b3f75e74" />
 
@@ -133,10 +134,13 @@ print("Predicted Output:", prediction.item())
 ### OUTPUT
 <img width="529" height="406" alt="Screenshot 2026-07-30 084746" src="https://github.com/user-attachments/assets/26c59798-edb1-417f-a428-f2d19af1fd5e" />
 
+
 <img width="523" height="387" alt="Screenshot 2026-07-30 084805" src="https://github.com/user-attachments/assets/0bd01ac4-817e-4392-b36d-b777e9ea794e" />
+
 
 ### New Sample Data Prediction
 <img width="290" height="35" alt="Screenshot 2026-07-30 084929" src="https://github.com/user-attachments/assets/20677809-85d8-41c9-931b-5646e2d36cb2" />
+
 
 
 ## RESULT
